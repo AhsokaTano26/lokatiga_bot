@@ -1,0 +1,14 @@
+# lokatiga_bot - 依赖清单
+# 安装: pip install -r requirements.txt
+
+nonebot2[fastapi,httpx,websockets]>=2.5.0
+nonebot-adapter-onebot>=2.4.6
+Pillow>=10.0.0
+httpx>=0.24.0
+
+# Emoji 渲染 (渲染 😊🎉 等彩色 emoji，不含则显示为方块)
+pilmoji>=1.4.0
+
+# 开发工具
+# ruff>=0.1.0
+# pyright>=1.1.0
